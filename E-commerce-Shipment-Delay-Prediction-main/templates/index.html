@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delivery Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Delivery Predictor</h2>
+    <p>E-Commerce Product On-Time Delivery Prediction</p>
+
+    <div class="grid">
+
+        <div>
+            <label>Warehouse Block</label>
+            <select id="warehouse">
+                <option>A</option>
+                <option>B</option>
+                <option>C</option>
+                <option>D</option>
+                <option>F</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Mode of Shipment</label>
+            <select id="shipment">
+                <option>Ship</option>
+                <option>Road</option>
+                <option>Flight</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Customer Care Calls</label>
+            <input type="number" id="calls">
+        </div>
+
+        <div>
+            <label>Customer Rating</label>
+            <input type="number" id="rating">
+        </div>
+
+        <div>
+            <label>Cost of Product</label>
+            <input type="number" id="cost">
+        </div>
+
+        <div>
+            <label>Prior Purchases</label>
+            <input type="number" id="purchases">
+        </div>
+
+        <div>
+            <label>Product Importance</label>
+            <select id="importance">
+                <option>high</option>
+                <option>medium</option>
+                <option>low</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Gender</label>
+            <select id="gender">
+                <option>M</option>
+                <option>F</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Discount Offered</label>
+            <input type="number" id="discount">
+        </div>
+
+        <div>
+            <label>Weight (gms)</label>
+            <input type="number" id="weight">
+        </div>
+
+    </div>
+
+    <button onclick="predictDelivery()">
+        Predict Delivery
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
